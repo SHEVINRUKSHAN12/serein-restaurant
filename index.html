@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11110f" />
+    <meta
+      name="description"
+      content="Serein — seasonal dining, thoughtfully composed. Explore our menu and reserve your table."
+    />
+    <title>Serein — Modern Dining</title>
+    <script>document.documentElement.classList.add("js")</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#home" aria-label="Serein home">
+        <span class="brand-mark">S</span>
+        <span class="brand-copy">
+          <strong>Serein</strong>
+          <small>Restaurant</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="header-book" data-open-booking>Reserve a table</button>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <div class="mobile-menu" aria-hidden="true">
+        <nav aria-label="Mobile navigation">
+          <a href="#home">Home</a>
+          <a href="#story">Our story</a>
+          <a href="#menu">Menu</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="button button-gold" data-open-booking>Reserve a table</button>
+        <div class="mobile-menu-meta">
+          <a href="tel:+94112345678">+94 11 234 5678</a>
+          <span>Colombo 03, Sri Lanka</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img class="hero-image" src="/assets/hero-steak.png" alt="Rosemary grilled tenderloin with roasted vegetables" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow light">Modern dining · Colombo</p>
+          <h1>Every plate<br />has a <em>story.</em></h1>
+          <p class="hero-intro">
+            Seasonal ingredients, quiet craft, and an evening designed to stay with you.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#menu">Explore the menu</a>
+            <button class="text-link light" data-open-booking>
+              Book your table
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-details" aria-label="Restaurant details">
+          <div><span>Opening hours</span><strong>Tue–Sun · 5:30–11:00 PM</strong></div>
+          <div><span>Reservations</span><strong>+94 11 234 5678</strong></div>
+        </div>
+        <a href="#story" class="scroll-cue" aria-label="Scroll to our story">
+          <span>Discover</span>
+          <i></i>
+        </a>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="story-copy reveal">
+          <p class="eyebrow">Our philosophy</p>
+          <h2>We cook with the<br /><em>rhythm of nature.</em></h2>
+          <p class="lead">
+            Serein is built around a simple belief: the best meals begin with honest ingredients and end with genuine connection.
+          </p>
+          <p>
+            Our menus follow the seasons, pairing Sri Lanka’s remarkable produce with modern European technique. Every detail—from the first welcome to the final pour—is considered, never complicated.
+          </p>
+          <a class="text-link" href="#experience">Meet the Serein experience <span>→</span></a>
+        </div>
+
+        <div class="story-visual reveal">
+          <div class="image-wrap">
+            <img src="/assets/chef-plating.png" alt="Chef carefully plating a tasting menu dish" loading="lazy" />
+          </div>
+          <div class="experience-stamp">
+            <strong>12</strong>
+            <span>years of<br />quiet craft</span>
+          </div>
+          <p class="image-caption">A precise touch. A generous spirit.</p>
+        </div>
+      </section>
+
+      <section class="menu-section section" id="menu">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow light">From our kitchen</p>
+            <h2>Seasonal favourites,<br /><em>composed daily.</em></h2>
+          </div>
+          <p>Our à la carte menu changes with the market. Here are a few plates currently defining the season.</p>
+        </div>
+
+        <div class="menu-filters reveal" role="tablist" aria-label="Menu categories">
+          <button class="filter active" role="tab" aria-selected="true" data-filter="all">All dishes</button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="starter">Starters</button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="main">Mains</button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="dessert">Desserts</button>
+        </div>
+
+        <div class="dish-grid">
+          <article class="dish-card reveal" data-category="main">
+            <div class="dish-image image-one">
+              <img src="/assets/hero-steak.png" alt="Ember-grilled beef" loading="lazy" />
+              <span>Chef's choice</span>
+            </div>
+            <div class="dish-info">
+              <div><h3>Ember-grilled beef</h3><strong>LKR 8,900</strong></div>
+              <p>Smoked shallot · pepper leaf · roasted jus</p>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-category="starter">
+            <div class="dish-image image-two">
+              <img src="/assets/chef-plating.png" alt="Lagoon prawn dish" loading="lazy" />
+            </div>
+            <div class="dish-info">
+              <div><h3>Lagoon prawn</h3><strong>LKR 4,200</strong></div>
+              <p>Young coconut · lime leaf · shellfish oil</p>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-category="main">
+            <div class="dish-image image-three">
+              <img src="/assets/hero-steak.png" alt="Fire-roasted garden vegetables" loading="lazy" />
+              <span>Plant forward</span>
+            </div>
+            <div class="dish-info">
+              <div><h3>Garden over fire</h3><strong>LKR 3,800</strong></div>
+              <p>Roasted roots · cashew cream · garden herbs</p>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-category="dessert">
+            <div class="dish-image image-four">
+              <img src="/assets/dining-room.png" alt="Dark chocolate dessert" loading="lazy" />
+            </div>
+            <div class="dish-info">
+              <div><h3>Ceylon chocolate</h3><strong>LKR 2,600</strong></div>
+              <p>72% cacao · burnt orange · sea salt</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-footer reveal">
+          <p>Vegetarian and vegan tasting journeys are available.</p>
+          <a class="button button-outline-light" href="#contact">View the full menu <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="experience section" id="experience">
+        <div class="experience-image reveal">
+          <img src="/assets/dining-room.png" alt="The warmly lit Serein dining room" loading="lazy" />
+          <div class="image-note">
+            <span>01</span>
+            <p>Designed for conversation,<br />crafted for occasion.</p>
+          </div>
+        </div>
+        <div class="experience-copy reveal">
+          <p class="eyebrow">The room</p>
+          <h2>An evening that<br /><em>unfolds slowly.</em></h2>
+          <p class="lead">
+            Warm light, intuitive service, and just enough space between tables. Serein is made for celebrations—and for Tuesdays that deserve to feel like one.
+          </p>
+          <div class="feature-list">
+            <div><span>01</span><p><strong>The tasting counter</strong>Eight seats. Full view of the kitchen.</p></div>
+            <div><span>02</span><p><strong>Private dining</strong>An intimate room for up to twelve guests.</p></div>
+            <div><span>03</span><p><strong>The cellar</strong>Old-world classics and new-world discoveries.</p></div>
+          </div>
+          <button class="button button-dark" data-open-booking>Plan your evening</button>
+        </div>
+      </section>
+
+      <section class="quote-section">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <blockquote class="reveal">
+          Thoughtful without being theatrical.<br />The kind of meal you keep <em>thinking about.</em>
+          <cite>— The Colombo Edit</cite>
+        </blockquote>
+      </section>
+
+      <section class="reservation-cta" id="contact">
+        <img src="/assets/dining-room.png" alt="" aria-hidden="true" loading="lazy" />
+        <div class="reservation-shade"></div>
+        <div class="reservation-content reveal">
+          <p class="eyebrow light">Your table awaits</p>
+          <h2>Let the evening<br /><em>begin.</em></h2>
+          <p>Dinner Tuesday through Sunday, from 5:30 PM.</p>
+          <button class="button button-gold" data-open-booking>Reserve a table</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark">S</span>
+          <span class="brand-copy"><strong>Serein</strong><small>Restaurant</small></span>
+        </a>
+        <p>A contemporary expression of seasonal dining in the heart of Colombo.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Facebook">f</a>
+        </div>
+      </div>
+      <div class="footer-columns">
+        <div><small>Visit</small><p>38 Galle Face Terrace<br />Colombo 03, Sri Lanka</p><a href="#">Get directions ↗</a></div>
+        <div><small>Contact</small><a href="tel:+94112345678">+94 11 234 5678</a><a href="mailto:hello@serein.lk">hello@serein.lk</a></div>
+        <div><small>Hours</small><p>Tuesday–Sunday<br />5:30 PM–11:00 PM</p></div>
+        <div><small>Explore</small><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#experience">Private dining</a></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Serein Restaurant</span>
+        <div><a href="#">Privacy</a><a href="#">Terms</a></div>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" aria-hidden="true">
+      <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+        <button class="modal-close" aria-label="Close reservation form">×</button>
+        <div class="modal-intro">
+          <p class="eyebrow">Reservations</p>
+          <h2 id="booking-title">Your evening<br /><em>at Serein.</em></h2>
+          <p>Select your preferred date and time. We’ll take care of everything else.</p>
+          <div class="modal-contact"><span>Prefer to call?</span><a href="tel:+94112345678">+94 11 234 5678</a></div>
+        </div>
+        <form class="booking-form">
+          <label>Full name<input name="name" type="text" placeholder="Your name" required /></label>
+          <label>Email address<input name="email" type="email" placeholder="you@example.com" required /></label>
+          <div class="form-row">
+            <label>Date<input name="date" type="date" required /></label>
+            <label>Guests<select name="guests"><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select></label>
+          </div>
+          <label>Time<select name="time"><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option></select></label>
+          <label>Anything we should know?<textarea name="notes" placeholder="Dietary requirements, occasion, or accessibility needs"></textarea></label>
+          <button class="button button-gold" type="submit">Request reservation</button>
+          <p class="form-note">No payment required. We’ll confirm by email within 24 hours.</p>
+        </form>
+        <div class="booking-success" aria-live="polite">
+          <span>✓</span>
+          <h2>Request received.</h2>
+          <p>Thank you. Our reservations team will be in touch within 24 hours.</p>
+          <button class="text-link modal-done">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
